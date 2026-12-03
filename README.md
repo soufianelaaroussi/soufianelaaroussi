@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Soufiane Laaroussi</h1>
-<p align="center">Data Engineer | M.Sc. student in Computer Science</p>
+<p align="center">Data Engineer | Python, Databases &amp; Cloud Systems</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/laaroussisoufiane" target="_blank">
@@ -20,7 +20,6 @@
 
 ### 🧠 About me
 
-- M.Sc. student in Computer Science at the Faculty of Sciences of Rabat.
 - Focused on data engineering, with a foundation in Python, databases, cloud platforms, and automation.
 - Interested in building dependable data workflows and cloud-based systems that turn data into useful insights.
 - Open to Data Engineering opportunities and collaborations.
