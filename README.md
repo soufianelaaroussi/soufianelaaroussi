@@ -27,6 +27,7 @@
 ### 🛠️ Skills
 
 - **Languages:** Python, Java, JavaScript/TypeScript.
+- **Data Platforms:** Microsoft Fabric (OneLake, Lakehouse, Data Factory, Warehouse, Power BI), Snowflake.
 - **Databases:** PostgreSQL, MySQL, MongoDB, Redis.
 - **Cloud & Systems:** AWS, Azure, GCP, Linux.
 - **Containers & Infrastructure:** Docker, Kubernetes, Terraform, Ansible.
