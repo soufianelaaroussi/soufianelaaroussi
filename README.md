@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm Soufiane Laaroussi</h1>
-<p align="center">M.Sc. student in Computer Science | Cloud, DevOps, and Security focused</p>
+<p align="center">Data Engineer | M.Sc. student in Computer Science</p>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/laaroussisoufiane" target="_blank">
@@ -18,33 +18,33 @@
 
 ---
 
-### 🧠 Snapshot
+### 🧠 About me
 
-- M.Sc. candidate at the Faculty of Sciences of Rabat, focusing on cloud platforms, automation, and secure infrastructure.
-- Building scalable, observable systems with a DevSecOps mindset and strong bias toward automation.
-- Open to Cloud/DevOps engineering opportunities and collaborations.
+- M.Sc. student in Computer Science at the Faculty of Sciences of Rabat.
+- Focused on data engineering, with a foundation in Python, databases, cloud platforms, and automation.
+- Interested in building dependable data workflows and cloud-based systems that turn data into useful insights.
+- Open to Data Engineering opportunities and collaborations.
 
-### 🎯 What I'm driving right now
+### 🛠️ Skills
 
-- Hardening skills across AWS, Docker, Kubernetes, and Terraform.
-- Practicing Infrastructure as Code, CI/CD, and policy-as-code for reliable releases.
-- Exploring AI-assisted operations for smarter monitoring and remediation.
+- **Languages:** Python, Java, JavaScript/TypeScript.
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis.
+- **Cloud & Systems:** AWS, Azure, GCP, Linux.
+- **Containers & Infrastructure:** Docker, Kubernetes, Terraform, Ansible.
+- **Backend & APIs:** FastAPI, Flask, Django, Spring, Node.js/Express.
+- **CI/CD & Observability:** GitHub Actions, GitLab CI, Jenkins, Grafana, Prometheus.
 
-### 🧩 Core Skills
+### 🎯 Areas of focus
 
-- **Cloud & Platforms:** AWS, Azure, GCP; Linux; Nginx/Apache.
-- **Containers & Orchestration:** Docker, Kubernetes; Helm basics.
-- **IaC & Automation:** Terraform, Ansible; CI/CD with GitHub Actions, GitLab CI, Jenkins.
-- **Languages & Frameworks:** Python (FastAPI, Flask, Django), Java (Spring), Node.js/Express, TypeScript/JavaScript (React, Angular, Vue).
-- **Data & Messaging:** MongoDB, MySQL, PostgreSQL, Redis.
-- **Observability & Reliability:** Grafana, Prometheus; tracing/logging fundamentals.
-- **Security & DevSecOps:** Secrets management, least-privilege mindset, shift-left practices.
+- Building data-backed applications and working with relational and NoSQL databases.
+- Developing reliable, automated workflows with Python and cloud infrastructure.
+- Growing my skills in data platforms, scalable processing, and data pipeline design.
 
-### 🚀 Featured Projects
+### 🚀 Featured projects
 
-- **Smart Health Diagnosis App** — AI-powered health recommendations with Flask, React, Gemini API, and MongoDB.
-- **Quiz App (MEAN)** — Quiz management platform with Angular, Node.js/Express, MongoDB, and JWT auth.
-- **IoT Water Level Monitoring** — NodeMCU ESP8266 + Blynk with real-time cloud dashboarding.
+- **Smart Health Diagnosis App** — AI-powered health recommendations built with Flask, React, Gemini API, and MongoDB.
+- **Quiz App (MEAN)** — Quiz management platform built with Angular, Node.js/Express, MongoDB, and JWT authentication.
+- **IoT Water Level Monitoring** — NodeMCU ESP8266 and Blynk project with real-time cloud dashboarding.
 - **Agile Project Management (Jira)** — HR system redesign case study using Scrum and Jira automation.
 
 ### 📊 GitHub Analytics
@@ -61,6 +61,6 @@
 ---
 
 <div align="center">
-  <b>“Automate everything, secure everything, and keep learning.”</b><br>
-  <b>Thanks for visiting—let's build something reliable together.</b>
+  <b>Building reliable data systems, one step at a time.</b><br>
+  <b>Thanks for visiting!</b>
 </div>
